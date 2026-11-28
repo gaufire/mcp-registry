@@ -1,0 +1,23 @@
+name: demopage
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - sales
+    - product-demo
+    - crm
+    - remote
+about:
+  title: DemoPage
+  description: Build a live AI product demo of your web app from its code, approve the screens buyers see, embed it on your site, record demos for new leads, and sync demo leads to your CRM.
+  icon: https://demopage.io/apple-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.demopage.io/mcp
+oauth:
+  - provider: demopage
+    secret: demopage.personal_access_token
+    env: DEMOPAGE_PERSONAL_ACCESS_TOKEN

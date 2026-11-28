@@ -1,0 +1,17 @@
+name: demopage-public
+type: remote
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - marketing
+    - website-audit
+    - product-demo
+    - remote
+about:
+  title: DemoPage Public Tools
+  description: No sign-in. Audit any SaaS website's demo and buyer experience live, look up 450+ published SaaS website grades, compare demo tools, and get embed code for a live product demo.
+  icon: https://demopage.io/apple-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.demopage.io/mcp/public
